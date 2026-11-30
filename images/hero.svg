@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="Hero placeholder">
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="55%" stop-color="#163a66"/>
+      <stop offset="100%" stop-color="#d7eef8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#ice)"/>
+  <rect x="80" y="620" width="1440" height="8" fill="#ffffff" opacity="0.85"/>
+  <circle cx="800" cy="624" r="70" fill="none" stroke="#c81e1e" stroke-width="6"/>
+  <circle cx="800" cy="624" r="10" fill="#c81e1e"/>
+  <text x="80" y="160" fill="#e8f6ff" font-family="sans-serif" font-size="28" letter-spacing="6">MIZUNOMORI</text>
+  <text x="80" y="250" fill="#ffffff" font-family="sans-serif" font-size="84" font-weight="700">HERO</text>
+  <text x="80" y="310" fill="#b9d7ea" font-family="sans-serif" font-size="28">Ice hockey site draft</text>
+</svg>
