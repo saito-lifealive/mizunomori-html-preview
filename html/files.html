@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>チーム内ファイル | 水の森アイスホッケークラブ</title>
+<meta name="description" content="関係者だけがファイルを登録し、ダウンロードするページです。一般公開の資料置き場ではありません。">
+<meta property="og:title" content="チーム内ファイル | 水の森アイスホッケークラブ">
+<meta property="og:description" content="関係者だけがファイルを登録し、ダウンロードするページです。一般公開の資料置き場ではありません。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へ</a>
+<header class="site-header">
+<div class="header-inner wrap">
+<a class="brand" href="index.html">
+<img src="../images/mizunomori-ihc_logo.png" width="48" height="48" alt="">
+<span>水の森<span class="brand-sub">アイスホッケークラブ</span></span>
+</a>
+<div class="nav-wrap">
+<input class="nav-check" id="nav-open" type="checkbox">
+<label class="nav-button" for="nav-open">メニュー</label>
+<nav class="site-nav" aria-label="主要">
+<div class="nav-group">
+<p class="nav-label">知る</p>
+<ul>
+<li><a href="index.html">ホーム</a></li>
+<li><a href="team.html">チーム紹介</a></li>
+<li><a href="coach.html">コーチ紹介</a></li>
+<li><a href="policy.html">チームの方針</a></li>
+<li><a href="practice.html">練習方針</a></li>
+</ul>
+</div>
+<div class="nav-group">
+<p class="nav-label">来る</p>
+<ul>
+<li><a href="join.html">メンバー募集</a></li>
+<li><a href="access.html">アクセス</a></li>
+</ul>
+</div>
+<div class="nav-group">
+<p class="nav-label">連絡</p>
+<ul>
+<li><a href="news.html">お知らせ</a></li>
+<li><a href="contact.html">問い合わせ</a></li>
+</ul>
+</div>
+<div class="nav-group">
+<p class="nav-label">チーム内</p>
+<ul>
+<li><a href="files.html" aria-current="page">チーム内ファイル</a></li>
+</ul>
+</div>
+</nav>
+</div>
+</div>
+</header>
+<p class="draft-banner">仮の文は「ダミー：」で始まっています。それ以外は、公式サイトと承認済みの原稿にある事実です。</p>
+<main id="main">
+<section class="hero">
+<div class="wrap">
+<p class="eyebrow">ファイル</p>
+<h1>チーム内ファイル</h1>
+<p class="lede">このページは、関係者だけがファイルを登録し、ダウンロードする場所です。一般公開の資料置き場にはしません。ホームに、このページへの入口を置きます。</p>
+</div>
+</section>
+<section>
+<div class="wrap">
+<p class="is-dummy">ダミー：見られるのは、在籍する選手の保護者、コーチ、マネージャーです。退会したあとは見られません。</p>
+<p class="is-dummy">ダミー：パスワードはマネージャーが個別に渡します。このページには書きません。</p>
+<p class="is-dummy">ダミー：置けるファイルは、練習の連絡、年間の予定、総会の資料、写真です。個人の成績表は置きません。</p>
+<p class="is-dummy" id="static-result" tabindex="-1" hidden>ダミー：この下書きはログインしません。パスワードは保存していません。</p>
+<form method="post" action="files.html" autocomplete="off">
+<div class="field">
+<label for="file-pass">パスワード</label>
+<input id="file-pass" name="file-pass" type="password" required autocomplete="off">
+</div>
+<button type="submit">ログイン</button>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<p class="footer-name">水の森アイスホッケークラブ</p>
+<ul class="footer-links">
+<li><a href="privacy.html">プライバシー</a></li>
+<li><a href="https://mizunomori-icehockey.club/">現行サイト</a></li>
+<li><a href="https://www.instagram.com/mizunomori.ihc/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only">（別ウィンドウ）</span></a></li>
+<li><a href="https://www.facebook.com/mizunomori.ihc/" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only">（別ウィンドウ）</span></a></li>
+<li><a href="https://www.facebook.com/tohokuironmen" target="_blank" rel="noopener noreferrer">東北アイアンメン Facebook<span class="sr-only">（別ウィンドウ）</span></a></li>
+</ul>
+<p class="footer-note">練習の場所はアイスリンク仙台。行き方は <a href="access.html">アクセス</a>。</p>
+</div>
+</footer>
+<script>
+(function () {
+  var form = document.querySelector('form');
+  var note = document.getElementById('static-result');
+  if (!form || !note) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    note.hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
