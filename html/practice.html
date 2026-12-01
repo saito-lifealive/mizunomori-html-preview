@@ -71,7 +71,7 @@
 <p><a href="team.html#schedule">チーム紹介の練習日を見る</a></p>
 <img class="hero-photo" src="images/practice.jpg" width="1600" height="1066" alt="赤い水の森のジャージで、氷の上を滑る子どもたち" loading="lazy" decoding="async">
 <p>体験の進め方としてサイトに書いてあるのは、次のことです。まず基礎的なスケーティングから始めます。慣れてきたらパックに触れ、パスを試します。進んだ子はシュートに挑戦する日もあります。</p>
-<p>このページの練習の進め方は、サイトに文章がありません。次の文は、すべて仮です。</p>
+<p>公式サイトに、練習の進め方の文章はありません。次の文は、すべて仮です。</p>
 <p class="is-dummy">ダミー：氷に出る前に、全員で挨拶をします。</p>
 <p class="is-dummy">ダミー：未経験の子は、その日の前半をスケーティングだけにします。止まれるようになってから、スティックを渡します。</p>
 <p class="is-dummy">ダミー：転んだら、自分で起きて列に戻ります。初めての子のそばには、コーチがつきます。</p>
@@ -80,7 +80,44 @@
 <p class="is-dummy">ダミー：Aカテゴリーと中学生の水曜日は、日曜日にやったスケーティングの続きと、パスとシュートをします。</p>
 </div>
 </section>
-</main>
+<section class="inquiry" id="inquiry">
+<div class="wrap">
+<h2>問い合わせ</h2>
+<p>体験、見学、入会、そのほかの連絡は、このフォームからどうぞ。</p>
+<p class="is-dummy" id="inquiry-note" tabindex="-1" hidden>ダミー：この下書きは送信しません。入力は保存していません。</p>
+<form class="inquiry-form" method="post" action="#inquiry">
+<div class="field">
+<label for="your-name">名前</label>
+<input id="your-name" name="your-name" type="text" required autocomplete="name" maxlength="400">
+</div>
+<div class="field">
+<label for="your-tel">電話番号</label>
+<input id="your-tel" name="your-tel" type="tel" required autocomplete="tel" maxlength="400">
+</div>
+<div class="field">
+<label for="your-email">メール</label>
+<input id="your-email" name="your-email" type="email" required autocomplete="email" maxlength="400">
+</div>
+<div class="field">
+<label for="your-message">メッセージ</label>
+<textarea id="your-message" name="your-message" required></textarea>
+</div>
+<button type="submit">送信する</button>
+</form>
+</div>
+</section>
+<script>
+(function () {
+  var form = document.querySelector('.inquiry-form');
+  var note = document.getElementById('inquiry-note');
+  if (!form || !note) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    note.hidden = false;
+    note.focus();
+  });
+})();
+</script></main>
 <footer class="site-footer">
 <div class="wrap footer-inner">
 <p class="footer-name">水の森アイスホッケークラブ</p>

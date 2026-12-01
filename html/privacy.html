@@ -67,17 +67,54 @@
 </section>
 <section>
 <div class="wrap">
-<p>問い合わせフォームと、チーム内ファイルで扱う情報について書きます。フォームで必須なのは、名前、電話番号、メールアドレス、お問い合わせ内容です。</p>
-<p>このページの扱い方は、サイトに文章がありません。次の文は、すべて仮です。</p>
+<p>問い合わせフォームと、チーム内ファイルで扱う情報について書きます。フォームで必須なのは、名前、電話番号、メール、メッセージです。</p>
+<p>公式サイトに、個人情報の扱いの文章はありません。次の文は、すべて仮です。</p>
 <p class="is-dummy">ダミー：フォームの内容を見るのは、マネージャーと、体験を担当するコーチだけです。</p>
 <p class="is-dummy">ダミー：送られた内容は2年間保管し、その後削除します。</p>
 <p class="is-dummy">ダミー：集めた情報は、体験と入会の連絡、およびチーム内の連絡にだけ使います。販売にも、広告の配信にも使いません。</p>
-<p class="is-dummy">ダミー：削除や訂正の依頼は、問い合わせフォームから受け付けます。返信の目安は1週間です。</p>
+<p class="is-dummy">ダミー：削除や訂正の依頼は、ページ下のフォームで受け付けます。返信の目安は1週間です。</p>
 <p class="is-dummy">ダミー：チーム内ファイルのログインに使うメールアドレスは、問い合わせの内容とは別の名簿で管理します。</p>
-<p><a href="contact.html">問い合わせへ</a></p>
+<p><a href="#inquiry">問い合わせフォームへ</a></p>
 </div>
 </section>
-</main>
+<section class="inquiry" id="inquiry">
+<div class="wrap">
+<h2>問い合わせ</h2>
+<p>体験、見学、入会、そのほかの連絡は、このフォームからどうぞ。</p>
+<p class="is-dummy" id="inquiry-note" tabindex="-1" hidden>ダミー：この下書きは送信しません。入力は保存していません。</p>
+<form class="inquiry-form" method="post" action="#inquiry">
+<div class="field">
+<label for="your-name">名前</label>
+<input id="your-name" name="your-name" type="text" required autocomplete="name" maxlength="400">
+</div>
+<div class="field">
+<label for="your-tel">電話番号</label>
+<input id="your-tel" name="your-tel" type="tel" required autocomplete="tel" maxlength="400">
+</div>
+<div class="field">
+<label for="your-email">メール</label>
+<input id="your-email" name="your-email" type="email" required autocomplete="email" maxlength="400">
+</div>
+<div class="field">
+<label for="your-message">メッセージ</label>
+<textarea id="your-message" name="your-message" required></textarea>
+</div>
+<button type="submit">送信する</button>
+</form>
+</div>
+</section>
+<script>
+(function () {
+  var form = document.querySelector('.inquiry-form');
+  var note = document.getElementById('inquiry-note');
+  if (!form || !note) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    note.hidden = false;
+    note.focus();
+  });
+})();
+</script></main>
 <footer class="site-footer">
 <div class="wrap footer-inner">
 <p class="footer-name">水の森アイスホッケークラブ</p>

@@ -68,19 +68,56 @@
 <section>
 <div class="wrap">
 <p>水の森アイスホッケークラブは、宮城県仙台市のアイスホッケークラブです。1975年に始まり、未就学児から社会人までが、アイスリンク仙台を拠点に活動しています。シニアチームの名前は東北アイアンメンです。</p>
-<p>このページの方針は、サイトに文章がありません。見出しのあとの文は、すべて仮です。</p>
+<p>公式サイトに、方針の文章はありません。見出しのあとは、すべて仮の文です。</p>
 <p class="is-dummy">ダミー：ジュニアでは、試合に勝つことより、次も氷に来たいと思うことを先にします。</p>
 <p class="is-dummy">ダミー：公式戦に出ることは強制しません。出たい子から、育成リーグや遠征に参加します。</p>
 <p class="is-dummy">ダミー：同じ時間の氷でも、未経験の子と経験のある子でメニューを分けます。</p>
 <p class="is-dummy">ダミー：女の子と男の子は、同じカテゴリーで練習します。性別でメニューを分けません。</p>
 <p class="is-dummy">ダミー：練習中の指示はコーチが出します。保護者はリンクの外から見ます。</p>
-<p class="is-dummy">ダミー：学校の行事、試験、けがで休むときは、試合より学校と回復を優先します。欠席の連絡は、前日までに問い合わせフォームへ送ってください。</p>
+<p class="is-dummy">ダミー：学校の行事、試験、けがで休むときは、試合より学校と回復を優先します。欠席の連絡は、前日までに、ページ下のフォームから送ってください。</p>
 <p class="is-dummy">ダミー：高校生になったら東北アイアンメンで続けるかどうかは、本人と保護者とコーチで話します。自動では移りません。</p>
-<p>コーチ個人のコメントは、コーチ紹介にあります。このページの文は、そのコメントをクラブの方針として転記したものではありません。</p>
+<p>コーチ個人のコメントは、コーチ紹介にあります。このページの文は、そのコメントを方針として写したものではありません。</p>
 <p><a href="coach.html">コーチ紹介を見る</a></p>
 </div>
 </section>
-</main>
+<section class="inquiry" id="inquiry">
+<div class="wrap">
+<h2>問い合わせ</h2>
+<p>体験、見学、入会、そのほかの連絡は、このフォームからどうぞ。</p>
+<p class="is-dummy" id="inquiry-note" tabindex="-1" hidden>ダミー：この下書きは送信しません。入力は保存していません。</p>
+<form class="inquiry-form" method="post" action="#inquiry">
+<div class="field">
+<label for="your-name">名前</label>
+<input id="your-name" name="your-name" type="text" required autocomplete="name" maxlength="400">
+</div>
+<div class="field">
+<label for="your-tel">電話番号</label>
+<input id="your-tel" name="your-tel" type="tel" required autocomplete="tel" maxlength="400">
+</div>
+<div class="field">
+<label for="your-email">メール</label>
+<input id="your-email" name="your-email" type="email" required autocomplete="email" maxlength="400">
+</div>
+<div class="field">
+<label for="your-message">メッセージ</label>
+<textarea id="your-message" name="your-message" required></textarea>
+</div>
+<button type="submit">送信する</button>
+</form>
+</div>
+</section>
+<script>
+(function () {
+  var form = document.querySelector('.inquiry-form');
+  var note = document.getElementById('inquiry-note');
+  if (!form || !note) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    note.hidden = false;
+    note.focus();
+  });
+})();
+</script></main>
 <footer class="site-footer">
 <div class="wrap footer-inner">
 <p class="footer-name">水の森アイスホッケークラブ</p>

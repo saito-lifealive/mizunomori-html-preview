@@ -77,10 +77,47 @@
 <h2>冬のリンク</h2>
 <p>冬季に使うベルサンピアみやぎ泉 スケートリンクは、宮城県黒川郡大和町にあります。番地はサイトにありません。</p>
 <p class="is-dummy">ダミー：ベルサンピアみやぎ泉への道順は、大和町の施設案内に従う、と仮に書いておきます。</p>
-<p class="actions"><a class="button dark" href="contact.html">体験を申し込む</a></p>
+<p class="actions"><a class="button dark" href="#inquiry">体験を申し込む</a></p>
 </div>
 </section>
-</main>
+<section class="inquiry" id="inquiry">
+<div class="wrap">
+<h2>問い合わせ</h2>
+<p>体験、見学、入会、そのほかの連絡は、このフォームからどうぞ。</p>
+<p class="is-dummy" id="inquiry-note" tabindex="-1" hidden>ダミー：この下書きは送信しません。入力は保存していません。</p>
+<form class="inquiry-form" method="post" action="#inquiry">
+<div class="field">
+<label for="your-name">名前</label>
+<input id="your-name" name="your-name" type="text" required autocomplete="name" maxlength="400">
+</div>
+<div class="field">
+<label for="your-tel">電話番号</label>
+<input id="your-tel" name="your-tel" type="tel" required autocomplete="tel" maxlength="400">
+</div>
+<div class="field">
+<label for="your-email">メール</label>
+<input id="your-email" name="your-email" type="email" required autocomplete="email" maxlength="400">
+</div>
+<div class="field">
+<label for="your-message">メッセージ</label>
+<textarea id="your-message" name="your-message" required></textarea>
+</div>
+<button type="submit">送信する</button>
+</form>
+</div>
+</section>
+<script>
+(function () {
+  var form = document.querySelector('.inquiry-form');
+  var note = document.getElementById('inquiry-note');
+  if (!form || !note) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    note.hidden = false;
+    note.focus();
+  });
+})();
+</script></main>
 <footer class="site-footer">
 <div class="wrap footer-inner">
 <p class="footer-name">水の森アイスホッケークラブ</p>

@@ -96,7 +96,7 @@
 </tbody>
 </table>
 </div>
-<p>同じ年代の人数を知りたい人は、この表を見てください。メンバー募集からも、ここへリンクします。</p>
+<p>同じ年代が何人いるかは、この表で分かります。メンバー募集からも、ここへリンクします。</p>
 </div>
 </section>
 <section id="schedule">
@@ -118,7 +118,7 @@
 </tbody>
 </table>
 </div>
-<p>練習場所はアイスリンク仙台です。住所は宮城県仙台市泉区高玉町9-2で、三井不動産 SPORTS LINK CITY FUN-TE! の中にあります。冬季はベルサンピアみやぎ泉も使います。行き方はアクセスのページに書きます。</p>
+<p>練習場所はアイスリンク仙台です。住所は宮城県仙台市泉区高玉町9-2で、三井不動産 SPORTS LINK CITY FUN-TE! の中にあります。冬季はベルサンピアみやぎ泉も使います。行き方は、アクセスのページにまとめています。</p>
 <p><a href="access.html">アクセスを見る</a></p>
 </div>
 </section>
@@ -159,11 +159,48 @@
 </tbody>
 </table>
 </div>
-<p>各種割引があります。割引の条件は、このページに書いてありません。</p>
-<p>遠征試合、育成リーグ、強化合宿などに参加するときは、別に個人の負担が発生することがあります。</p>
+<p>各種割引があります。割引の条件は、このページには載せていません。</p>
+<p>遠征試合、育成リーグ、強化合宿などに参加するときは、別に個人の負担がかかることがあります。</p>
 </div>
 </section>
-</main>
+<section class="inquiry" id="inquiry">
+<div class="wrap">
+<h2>問い合わせ</h2>
+<p>体験、見学、入会、そのほかの連絡は、このフォームからどうぞ。</p>
+<p class="is-dummy" id="inquiry-note" tabindex="-1" hidden>ダミー：この下書きは送信しません。入力は保存していません。</p>
+<form class="inquiry-form" method="post" action="#inquiry">
+<div class="field">
+<label for="your-name">名前</label>
+<input id="your-name" name="your-name" type="text" required autocomplete="name" maxlength="400">
+</div>
+<div class="field">
+<label for="your-tel">電話番号</label>
+<input id="your-tel" name="your-tel" type="tel" required autocomplete="tel" maxlength="400">
+</div>
+<div class="field">
+<label for="your-email">メール</label>
+<input id="your-email" name="your-email" type="email" required autocomplete="email" maxlength="400">
+</div>
+<div class="field">
+<label for="your-message">メッセージ</label>
+<textarea id="your-message" name="your-message" required></textarea>
+</div>
+<button type="submit">送信する</button>
+</form>
+</div>
+</section>
+<script>
+(function () {
+  var form = document.querySelector('.inquiry-form');
+  var note = document.getElementById('inquiry-note');
+  if (!form || !note) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    note.hidden = false;
+    note.focus();
+  });
+})();
+</script></main>
 <footer class="site-footer">
 <div class="wrap footer-inner">
 <p class="footer-name">水の森アイスホッケークラブ</p>
