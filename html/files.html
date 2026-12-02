@@ -9,19 +9,19 @@
 <meta property="og:description" content="関係者だけがファイルを登録し、ダウンロードするページです。一般公開の資料置き場ではありません。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.1/css/all.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#main">本文へ</a>
 <header class="site-header">
-<div class="header-inner wrap">
+<div class="head-bar">
 <a class="brand" href="index.html">
-<img src="images/mizunomori-ihc_logo.png" width="58" height="58" alt="水の森アイスホッケークラブ">
+<img src="images/mizunomori-ihc_logo.png" alt="水の森アイスホッケークラブ">
 <span class="team-name">MIZUNOMORI<br>ICEHOCKEY<br>CLUB</span>
 </a>
-<div class="nav-wrap">
 <input class="nav-check" id="nav-open" type="checkbox">
-<label class="nav-button" for="nav-open"><span class="nav-bars" aria-hidden="true"></span><span class="sr-only">メニュー</span></label>
+<label class="nav-button" for="nav-open"><span class="nav-bar"></span><span class="nav-bar"></span><span class="nav-bar"></span><span class="sr-only">メニュー</span></label>
 <nav class="site-nav" aria-label="主要">
 <div class="nav-group">
 <p class="nav-label">知る</p>
@@ -55,16 +55,19 @@
 </div>
 </nav>
 </div>
-</div>
 </header>
 <p class="draft-banner">仮の文は「ダミー：」で始まっています。それ以外は、公式サイトと承認済みの原稿にある事実です。</p>
-<main id="main">
-<section class="hero">
-<div class="wrap">
-<p class="eyebrow">ファイル</p>
-<h1>チーム内ファイル</h1>
-<p class="lede">ここは、関係者だけがファイルを登録し、ダウンロードする場所です。一般の資料置き場ではありません。ホームからも入れます。</p>
-</div>
+<main id="main" class="contents">
+<nav class="breadcrumb" aria-label="パンくずリスト">
+<ol class="breadcrumb__list">
+<li class="breadcrumb__item"><a href="index.html">ホーム</a></li>
+<li class="breadcrumb__item"><span aria-current="page">チーム内ファイル</span></li>
+</ol>
+</nav>
+<div class="seo-summary"><p>関係者だけがファイルを登録し、ダウンロードするページです。一般公開の資料置き場ではありません。</p></div>
+<section class="intro pb0">
+<h1 class="files-keyvisual intro-title">チーム内ファイル</h1>
+<p class="intro-text">ここは、関係者だけがファイルを登録し、ダウンロードする場所です。一般の資料置き場ではありません。ホームからも入れます。</p>
 </section>
 <section>
 <div class="wrap">
@@ -83,7 +86,7 @@
 </section>
 <section class="inquiry" id="inquiry">
 <div class="wrap">
-<h2>問い合わせ</h2>
+<h2><span>問い合わせ</span></h2>
 <p>体験、見学、入会、そのほかの連絡は、このフォームからどうぞ。</p>
 <p class="is-dummy" id="inquiry-note" tabindex="-1" hidden>ダミー：この下書きは送信しません。入力は保存していません。</p>
 <form class="inquiry-form" method="post" action="#inquiry">
